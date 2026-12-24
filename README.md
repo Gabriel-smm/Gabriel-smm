@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/header-dark.svg"><img src="images/header-light.svg" width="100%" alt="Gabriel Marques. Robots, radio links and AI on local hardware"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/header-dark.svg"><img src="images/header-light.svg" width="100%" alt="Gabriel Marques. Robots, data science and intelligence on local hardware"></picture>
 
 I'm a Computer Engineering student at the **University of Notre Dame**, from São Paulo, Brazil. I'm curious about almost everything, from astronomy to philosophy, but what excites me most is **the moment science becomes engineering**: when an idea that works on paper turns into something real.
 
@@ -7,7 +7,7 @@ I'm a Computer Engineering student at the **University of Notre Dame**, from Sã
 ### Now and next
 
 - 🤖 Teaching a **UR10 robot arm** to work on its own at the MiniRo Lab
-- 📡 Leading communications software for the **Domer Rover**, Notre Dame's rover team
+- 📡 Leading communications and navigation software for the **Domer Rover**, Notre Dame's Mars rover team
 - ⚡ Benchmarking **open-weight LLMs** for a campus inference cluster
 - 🌎 Next, long term: helping **Brazil build physical AI** instead of only buying it
 
