@@ -1,32 +1,40 @@
-### Hi there, I'm Gabriel 👋
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/header-dark.svg"><img src="images/header-light.svg" width="100%" alt="Gabriel Marques. Robots, radio links and AI on local hardware"></picture>
 
-I am a Computer Engineering student at the **University of Notre Dame**, driven by a passion for integrating the physical and digital world to promote people's wellbeing.
+I'm a Computer Engineering student at the **University of Notre Dame**, from São Paulo, Brazil. I'm curious about almost everything, from astronomy to philosophy, but what excites me most is **the moment science becomes engineering**: when an idea that works on paper turns into something real.
 
-My focus is on the intersection of hardware and software: building efficient systems and exploring how innovation can improve people's lives.
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/signal-dark.svg"><img src="images/signal-light.svg" width="100%" alt=""></picture>
 
-- 🔭 **Projects I'm proudest of:**
-  - [**auto-UR10**](https://github.com/Gabriel-smm/auto-UR10): brought a donated robot arm with no documentation back to life, controlled from Python.
-  - [**RoverLink**](https://github.com/Domer-Rover/phoenix-software/tree/main/radio_comms/roverlink): the radio protocol for Notre Dame's Domer Rover, built so commands don't get lost silently.
-  - [**AI Inference Cluster**](https://github.com/Francisco-MEB/aiml-inference): wrote the benchmark our club uses to test open-weight LLMs for campus.
-- 💡 **Interests:** Embedded Systems, Robotics, Physical AI, World Models, Machine Learning, Local/Edge AI.
----
+### Now and next
 
-### 🛠 Languages & Tools
+- 🤖 Teaching a **UR10 robot arm** to work on its own at the MiniRo Lab
+- 📡 Leading communications software for the **Domer Rover**, Notre Dame's rover team
+- ⚡ Benchmarking **open-weight LLMs** for a campus inference cluster
+- 🌎 Next, long term: helping **Brazil build physical AI** instead of only buying it
+
+### Selected work
+
+<p>
+<a href="https://github.com/Gabriel-smm/auto-UR10"><picture><source media="(prefers-color-scheme: dark)" srcset="images/auto-ur10-dark.svg"><img src="images/auto-ur10-light.svg" width="274" alt="auto-UR10: a donated robot arm with no documentation, back in service and controlled from Python"></picture></a>
+<a href="https://github.com/Domer-Rover/phoenix-software/tree/main/radio_comms/roverlink"><picture><source media="(prefers-color-scheme: dark)" srcset="images/roverlink-dark.svg"><img src="images/roverlink-light.svg" width="274" alt="RoverLink: the Domer Rover's radio protocol. In a simulated restart, 35 of 35 commands arrive, against 18 of 35 before"></picture></a>
+<a href="https://github.com/Francisco-MEB/aiml-inference"><picture><source media="(prefers-color-scheme: dark)" srcset="images/inference-dark.svg"><img src="images/inference-light.svg" width="274" alt="AI Inference Cluster: the benchmark our club uses to test open-weight LLMs for campus"></picture></a>
+</p>
+
+**Interests:** Robotics, Embedded Systems, Physical AI, Local/Edge AI
+
+### Languages & Tools
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,python,arduino,linux,git,bash,ros,pytorch,fastapi" />
+    <img src="https://skillicons.dev/icons?i=c,cpp,python,arduino,linux,git,bash,pytorch,fastapi" />
   </a>
 </p>
 <p align="left">
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
 </p>
 
----
-
-### 🌱 Learning Now
+### Learning now
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=docker,react,tailwind,html,css" />
+    <img src="https://skillicons.dev/icons?i=ros,docker,react,tailwind,html,css" />
   </a>
 </p>
 <p align="left">
