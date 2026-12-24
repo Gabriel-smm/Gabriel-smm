@@ -9,6 +9,7 @@ I'm a Computer Engineering student at the **University of Notre Dame**, from Sã
 - 🤖 Teaching a **UR10 robot arm** to work on its own at the MiniRo Lab
 - 📡 Leading communications and navigation software for the **Domer Rover**, Notre Dame's Mars rover team
 - ⚡ Benchmarking **open-weight LLMs** for a campus inference cluster
+- 🧩 Building **[Korda](https://github.com/leeunam/korda)**: AI agents that turn a client conversation into a tested data delivery, with a person approving each step
 - 🌎 Next, long term: helping **Brazil build physical AI** instead of only buying it
 
 ### Selected work
